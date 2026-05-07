@@ -1,34 +1,34 @@
 # Welcome to the ALICE Masterclass experiment on the topic: the nuclear modification factor R<sub>AA</sub>!
 
-Cvičenie pozostáva z troch častí:
+The exercise consists of three parts:
 
-1) Jupyter-Notebook ([Dokumentation](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#notebook-user-interface)) s praktickým úvodom úvodom do objektovo-orientovaného programovania a cvičeniami k programovaciemu jazyku __Python__
+1) Jupyter-Notebook ([Dokumentation](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#notebook-user-interface)) with a practical introduction to object-oriented programming and exercises in the Python programming language
 
-2) Prednáška so zadaním úlohy
+2) A lecture with assignment of the task
 
-3) Analýza dát experimentu ALICE
+3) Data analysis of the ALICE experiment
 
-## Úvod do Masterclasses:
+## Introduction to the Masterclasses:
 
-Tento úvod poskytuje základy použitého programovacieho jazyka __Python__ spolu s príkladmi. Kliknutím na tlačidlo ```launch binder``` môžte načítať potrebný Notebook.
+This introduction provides the fundamentals of the __Python__  programming language used, along with examples. By clicking the ```launch binder``` button, you can load the required Notebook.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_python_uvod.ipynb)
 
-Riešenia nájdete v nasledujúcon notebooku:
+The solutions can be found in the following notebook:
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_python_uvod_risenia.ipynb)
 
- (Chvíľu to môže trvať, kým sa celé prostredie načíta. Prosím, dajte pozor na to, že po 10 minútach nečinnosti vyprší čas a prostredie sa musí celé načítať odznova a všetky zmeny budú stratené)
+ (It may take a while for the entire environment to load. Please note that after 10 minutes of inactivity, the session will expire, and the environment will need to be reloaded from scratch; all changes will be lost.)
 
 ## R_AA Masterclasses:
 
-Po úvode nasleduje cvičenie, kde sa zjednodušene počíta jadrový modifikačný faktor R<sub>AA</sub> pre nasledujúce centralitné triedy:
+After the introduction, there is an exercise where the nuclear modification factor R<sub>AA</sub> is calculated in a simplified way for the following centrality classes::
 
 *  0-5%
 *  5-10%
 *  10-30%
 *  30-50%
 
-A štyri intervaly priečnej hybnosti:
+And four transverse momentum intervals:
 
 * 5-6 GeV/c
 * 6-7 GeV/c
@@ -37,15 +37,15 @@ A štyri intervaly priečnej hybnosti:
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_kratke.ipynb)
 
-Riešenia k úloham nájdete: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_kratke_riesenia.ipynb)
+The solutions to the exercises can be found: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_kratke_riesenia.ipynb)
 
-Pri reálnej analýze dát sa počítajú celé hybnostné spektrá
+In a real data analysis, full momentum spectra are calculated.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA.ipynb)
 
-Plne vyriešená úloha:
+Fully solved exercise:
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_FullySolved.ipynb)
 
-Notebook na vyhodnotenie:
+Notebook for evaluation:
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lhusova/ALICE_MC_RAA/main?filepath=ALICE_RAA_Vyhodnotenie.ipynb)
