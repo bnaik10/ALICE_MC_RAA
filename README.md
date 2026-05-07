@@ -1,4 +1,4 @@
-# Vitajte pri Materclasses experimentu ALICE na tému: Jadrový modifikačný faktor R<sub>AA</sub>!
+# Welcome to the ALICE Masterclass experiment on the topic: the nuclear modification factor R<sub>AA</sub>!
 
 Cvičenie pozostáva z troch častí:
 
